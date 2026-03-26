@@ -1,0 +1,90 @@
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjdSampleWrapper.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjdSampleWrapper.pdb
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\AntdUI.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjDev3dView.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjDevCommon.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjDevCommunication.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjDevExt.TCP.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjDevMeasure.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LjDevSampleExtensions.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\SuperSocket.SocketBase.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\SuperSocket.ProtoBase.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\SuperSocket.Facility.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\SuperSocket.ClientEngine.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\KeyProcess.Net.Controls.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\KeyProcess.Net.Wrapper.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\LiveChartViewMerge.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\SuperSocket.Common.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\log4net.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\bin\x64\Debug\Newtonsoft.Json.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.AssemblyReference.cache
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.Ljd3DViewEx.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.SelectOutputDataForm.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LMonitor.ImageStripBar.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.JudgeDetail.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.JudgementForm.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LongTimeProcessForm.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.CollapseEx.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LComplexParameterEdit.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LjdMeasureParamterEditForm.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LParameterEdit.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LRegionArrayEditor.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LRegionEditor.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LToolParaEdit.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LScriptParamEdit.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.ScriptEditForm.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.OpenSourceLicense.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.Properties.Resources.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.ObjectTreeView.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.ResultView.resources
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.GenerateResource.cache
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.CoreCompileInputs.cache
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.CopyComplete
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.dll
+C:\Users\C210502\Desktop\对应\LJD\00_基本资料\02_KC样例\04_LjdXXXSampleApp\LjdXXXSampleApp-Ver1.2测试版 - 副本\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.pdb
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjdSampleWrapper.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjdSampleWrapper.pdb
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\AntdUI.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjDev3dView.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjDevCommon.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjDevCommunication.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjDevExt.TCP.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjDevMeasure.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LjDevSampleExtensions.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\SuperSocket.SocketBase.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\SuperSocket.ProtoBase.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\SuperSocket.Facility.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\SuperSocket.ClientEngine.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\KeyProcess.Net.Controls.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\KeyProcess.Net.Wrapper.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\LiveChartViewMerge.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\SuperSocket.Common.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\log4net.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\bin\x64\Debug\Newtonsoft.Json.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.AssemblyReference.cache
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.Ljd3DViewEx.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.SelectOutputDataForm.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LMonitor.ImageStripBar.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.JudgeDetail.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.JudgementForm.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LongTimeProcessForm.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.CollapseEx.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LComplexParameterEdit.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LjdMeasureParamterEditForm.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LParameterEdit.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LRegionArrayEditor.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LRegionEditor.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LToolParaEdit.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.LScriptParamEdit.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.ScriptEditForm.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.OpenSourceLicense.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.Properties.Resources.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.ObjectTreeView.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.ResultView.resources
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.GenerateResource.cache
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.CoreCompileInputs.cache
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.csproj.CopyComplete
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.dll
+C:\Users\C211103\Documents\LJD\LJD官方样例\LJDV1.2正式版\LjdXXXSampleApp-Ver1.2正式版\Src\SampleWrapper\obj\x64\Debug\LjdSampleWrapper.pdb

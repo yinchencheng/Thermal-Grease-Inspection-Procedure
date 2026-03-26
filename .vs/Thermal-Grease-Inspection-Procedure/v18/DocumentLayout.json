@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Thermal-Grease-Inspection-Procedure\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u4E3B\u7A97\u4F53.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u4E3B\u7A97\u4F53.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\parameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\parameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u4E3B\u7A97\u4F53.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u4E3B\u7A97\u4F53.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|d:\\thermal-grease-inspection-procedure\\winform_c#\\frm_\u8F6F\u4EF6\u6CE8\u518C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u8F6F\u4EF6\u6CE8\u518C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u8F6F\u4EF6\u6CE8\u518C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u8F6F\u4EF6\u6CE8\u518C.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\interlockmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\interlockmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u68C0\u6D4B\u5224\u5B9A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u68C0\u6D4B\u5224\u5B9A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u68C0\u6D4B\u5224\u5B9A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u68C0\u6D4B\u5224\u5B9A.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u68C0\u6D4B\u5224\u5B9A.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u68C0\u6D4B\u5224\u5B9A.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\mesapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\mesapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\mesupdaterequest\u6CFD\u9E3F.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\mesupdaterequest\u6CFD\u9E3F.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u8868\u5934\u53C2\u6570.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u8868\u5934\u53C2\u6570.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\mesupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\mesupdaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u7CFB\u7EDF\u53C2\u6570.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u7CFB\u7EDF\u53C2\u6570.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|D:\\Thermal-Grease-Inspection-Procedure\\winform_c#\\frm_\u7CFB\u7EDF\u53C2\u6570.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D19513A8-2866-4F59-899A-84FF7792BA43}|Winform_C#\\\u5BFC\u70ED\u818F\u539A\u5EA6\u68C0\u6D4B.csproj|solutionrelative:winform_c#\\frm_\u7CFB\u7EDF\u53C2\u6570.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "RelativeToolTip": "Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:38:13.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Frm_\u8F6F\u4EF6\u6CE8\u518C.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs",
+              "ToolTip": "D:\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u8F6F\u4EF6\u6CE8\u518C.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T09:34:27.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm_\u4E3B\u7A97\u4F53.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs",
+              "RelativeToolTip": "Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwGUAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T01:56:33.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Frm_\u68C0\u6D4B\u5224\u5B9A.Designer.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.Designer.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.Designer.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.Designer.cs",
+              "RelativeToolTip": "Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.Designer.cs",
+              "ViewState": "AgIAAMkCAAAAAAAAAAAowOICAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T00:59:18.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs",
+              "ToolTip": "D:\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u9E3F\u6D77.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T00:59:00.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Parameters.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Parameters.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Parameters.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Parameters.cs",
+              "RelativeToolTip": "Winform_C#\\Parameters.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAUwIkBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T00:46:50.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "RelativeToolTip": "Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAAFAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T00:46:37.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Frm_\u8868\u5934\u53C2\u6570.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u8868\u5934\u53C2\u6570.cs",
+              "ToolTip": "D:\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T05:11:18.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MESUpdateRequest\u6CFD\u9E3F.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\MESUpdateRequest\u6CFD\u9E3F.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\MESUpdateRequest\u6CFD\u9E3F.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\MESUpdateRequest\u6CFD\u9E3F.cs",
+              "RelativeToolTip": "Winform_C#\\MESUpdateRequest\u6CFD\u9E3F.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAcwGcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:44:47.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MESUpdateRequest.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\MESUpdateRequest.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\MESUpdateRequest.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\MESUpdateRequest.cs",
+              "RelativeToolTip": "Winform_C#\\MESUpdateRequest.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAA5wLIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:44:04.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs",
+              "RelativeToolTip": "Winform_C#\\Frm_\u8868\u5934\u53C2\u6570_\u5B9D\u5FB7.cs",
+              "ViewState": "AgIAAEUBAAAAAAAAAAAWwFcBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:21:46.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MESApiClient.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\MESApiClient.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\MESApiClient.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\MESApiClient.cs",
+              "RelativeToolTip": "Winform_C#\\MESApiClient.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAMwCQBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:41:44.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Frm_\u68C0\u6D4B\u5224\u5B9A.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs",
+              "ToolTip": "D:\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\\u66FC\u8D6B\u9879\u76EE\u6587\u4EF6\\\u5BFC\u70ED\u818F\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u68C0\u6D4B\u5224\u5B9A.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:22:18.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "RelativeToolTip": "Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:29:40.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Frm_\u7CFB\u7EDF\u53C2\u6570.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs",
+              "ToolTip": "D:\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\\u66FC\u8D6B-\u5BFC\u70ED\u818F\u68C0\u6D4B\u7A0B\u5E8F\\Winform_C#\\Frm_\u7CFB\u7EDF\u53C2\u6570.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T08:05:57.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InterlockManager.cs",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\InterlockManager.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\InterlockManager.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\InterlockManager.cs",
+              "RelativeToolTip": "Winform_C#\\InterlockManager.cs",
+              "ViewState": "AgIAAPkAAAAAAAAAAAAAAPkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T02:58:38.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Frm_\u4E3B\u7A97\u4F53.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs",
+              "RelativeDocumentMoniker": "Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs",
+              "ToolTip": "D:\\Thermal-Grease-Inspection-Procedure\\Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Winform_C#\\Frm_\u4E3B\u7A97\u4F53.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T01:31:25.735Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

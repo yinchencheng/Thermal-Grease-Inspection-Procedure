@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<Communication xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <LogLevel>Debug</LogLevel>
+  <LogFileExistDay>1</LogFileExistDay>
+  <PlcEnable>false</PlcEnable>
+  <PlcType>MOdbusTcpNet</PlcType>
+  <PlcIpAddress>192.168.100.10</PlcIpAddress>
+  <PlcIpPort>502</PlcIpPort>
+  <PlcDevice>0x01</PlcDevice>
+  <TcpClientEnable>false</TcpClientEnable>
+  <TcpClientIpAddress>192.168.0.1:24691:24692</TcpClientIpAddress>
+  <TcpClientIpPort>9600</TcpClientIpPort>
+  <useLJSEnable>true</useLJSEnable>
+  <TcpServerIpAddress>127.0.0.1</TcpServerIpAddress>
+  <TcpServerIpPort>9600</TcpServerIpPort>
+  <ImagePath>D:\检测图片</ImagePath>
+  <CSVSavePath>D:\检测数据</CSVSavePath>
+  <productName>检测配置</productName>
+  <DeviceCamNum>1</DeviceCamNum>
+  <m串口号1>COM5</m串口号1>
+  <m波特率1>115200</m波特率1>
+  <m串口号2>COM3</m串口号2>
+  <m波特率2>115200</m波特率2>
+  <mesurl>http://10.184.0.177:9004</mesurl>
+  <snCheckApi>/apis/sfc/equipment/checkroute</snCheckApi>
+  <updatesfcApi>/apis/sfc/equipment/updatesfc</updatesfcApi>
+  <dataLoadApi>/apis/sfc/equipment/upload</dataLoadApi>
+  <setDownApi>/apis/sfc/equipment/getsetting</setDownApi>
+</Communication>

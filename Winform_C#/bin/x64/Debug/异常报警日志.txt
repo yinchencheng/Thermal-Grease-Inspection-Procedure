@@ -1,0 +1,1434 @@
+2026/1/19 10:36:23软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.IO.IOException: 无法创建“D:\Image”，因为同名文件或目录已存在。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   在 System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1382
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__41_8() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1308
+   在 System.Threading.Tasks.Task.Execute()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.IO.IOException: 无法创建“D:\Image”，因为同名文件或目录已存在。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   在 System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1382
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__41_8() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1308
+   在 System.Threading.Tasks.Task.Execute()<---
+
+2026/1/19 10:38:48软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.IO.IOException: 无法创建“D:\Image”，因为同名文件或目录已存在。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   在 System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1382
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__41_8() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1308
+   在 System.Threading.Tasks.Task.Execute()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.IO.IOException: 无法创建“D:\Image”，因为同名文件或目录已存在。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   在 System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1382
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__41_8() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1308
+   在 System.Threading.Tasks.Task.Execute()<---
+
+2026/1/19 11:00:31软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 424
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 424<---
+
+2026/1/19 11:00:31软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 424
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 424<---
+
+2026/1/19 11:01:29软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425<---
+
+2026/1/19 11:06:11软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425<---
+
+2026/1/19 11:06:11软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425<---
+
+2026/1/19 11:11:48软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 425<---
+
+2026/1/19 11:15:27软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438<---
+
+2026/1/19 11:17:25软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438<---
+
+2026/1/19 11:18:43软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438<---
+
+2026/1/19 11:19:11软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 438<---
+
+2026/1/19 11:21:19软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472<---
+
+2026/1/19 11:21:36软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472<---
+
+2026/1/19 11:27:21软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472<---
+
+2026/1/19 11:32:09软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 472<---
+
+2026/1/19 11:34:21软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_数据查询..ctor()
+   在 LjdCSSampleApp.Frm_主界面.数据查询ToolStripMenuItem_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.RaiseEvent(Object key, EventArgs e)
+   在 System.Windows.Forms.ToolStripMenuItem.OnClick(EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.HandleClick(EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.HandleMouseUp(MouseEventArgs e)
+   在 System.Windows.Forms.ToolStrip.OnMouseUp(MouseEventArgs mea)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ToolStrip.WndProc(Message& m)
+   在 System.Windows.Forms.MenuStrip.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 11:06:37软件运行异常
+System.OverflowException: 值对于 Decimal 太大或太小。
+   在 System.Decimal..ctor(Double value)
+   在 System.Decimal.op_Explicit(Double value)
+   在 LjdCSSampleApp.Frm_系统参数.comboBox1_SelectedIndexChanged(Object sender, EventArgs e)
+   在 System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 LjdCSSampleApp.Frm_系统参数.numericUpDown2_ValueChanged(Object sender, EventArgs e)
+   在 System.Windows.Forms.NumericUpDown.OnValueChanged(EventArgs e)
+   在 System.Windows.Forms.NumericUpDown.set_Value(Decimal value)
+   在 System.Windows.Forms.NumericUpDown.UpButton()
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.OnUpDown(UpDownEventArgs upevent)
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.BeginButtonPress(MouseEventArgs e)
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.OnMouseDown(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseDown(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 11:06:51软件运行异常
+System.OverflowException: 值对于 Decimal 太大或太小。
+   在 System.Decimal..ctor(Double value)
+   在 System.Decimal.op_Explicit(Double value)
+   在 LjdCSSampleApp.Frm_系统参数.comboBox1_SelectedIndexChanged(Object sender, EventArgs e)
+   在 System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 LjdCSSampleApp.Frm_系统参数.numericUpDown2_ValueChanged(Object sender, EventArgs e)
+   在 System.Windows.Forms.NumericUpDown.OnValueChanged(EventArgs e)
+   在 System.Windows.Forms.NumericUpDown.set_Value(Decimal value)
+   在 System.Windows.Forms.NumericUpDown.UpButton()
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.OnUpDown(UpDownEventArgs upevent)
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.BeginButtonPress(MouseEventArgs e)
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.OnMouseDown(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseDown(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 11:07:58软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_数据查询..ctor() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_数据查询.cs:行号 29
+   在 LjdCSSampleApp.Frm_主界面.数据查询ToolStripMenuItem_Click(Object sender, EventArgs e) 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1664
+   在 System.Windows.Forms.ToolStripItem.RaiseEvent(Object key, EventArgs e)
+   在 System.Windows.Forms.ToolStripMenuItem.OnClick(EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.HandleClick(EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.HandleMouseUp(MouseEventArgs e)
+   在 System.Windows.Forms.ToolStrip.OnMouseUp(MouseEventArgs mea)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ToolStrip.WndProc(Message& m)
+   在 System.Windows.Forms.MenuStrip.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 11:09:06软件运行异常
+System.ArgumentOutOfRangeException: “-135790591”的值对于“Value”无效。“Value”应介于 'Minimum' 和 'Maximum' 之间。
+参数名: Value
+   在 System.Windows.Forms.NumericUpDown.set_Value(Decimal value)
+   在 LjdCSSampleApp.Frm_系统参数.comboBox1_SelectedIndexChanged(Object sender, EventArgs e) 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_系统参数.cs:行号 237
+   在 System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   在 System.Windows.Forms.ComboBox.WmReflectCommand(Message& m)
+   在 System.Windows.Forms.ComboBox.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 11:26:46软件运行异常
+System.ArgumentOutOfRangeException: “-5536”的值对于“Value”无效。“Value”应介于 'Minimum' 和 'Maximum' 之间。
+参数名: Value
+   在 System.Windows.Forms.NumericUpDown.set_Value(Decimal value)
+   在 LjdCSSampleApp.Frm_系统参数.comboBox1_SelectedIndexChanged(Object sender, EventArgs e)
+   在 System.Windows.Forms.ComboBox.OnSelectedIndexChanged(EventArgs e)
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 LjdCSSampleApp.Frm_系统参数.numericUpDown2_ValueChanged(Object sender, EventArgs e)
+   在 System.Windows.Forms.NumericUpDown.OnValueChanged(EventArgs e)
+   在 System.Windows.Forms.NumericUpDown.set_Value(Decimal value)
+   在 System.Windows.Forms.NumericUpDown.UpButton()
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.OnUpDown(UpDownEventArgs upevent)
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.BeginButtonPress(MouseEventArgs e)
+   在 System.Windows.Forms.UpDownBase.UpDownButtons.OnMouseDown(MouseEventArgs e)
+   在 System.Windows.Forms.Control.WmMouseDown(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 14:20:53软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_数据查询..ctor() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_数据查询.cs:行号 29
+   在 LjdCSSampleApp.Frm_主界面.数据查询ToolStripMenuItem_Click(Object sender, EventArgs e) 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1700
+   在 System.Windows.Forms.ToolStripItem.RaiseEvent(Object key, EventArgs e)
+   在 System.Windows.Forms.ToolStripMenuItem.OnClick(EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.HandleClick(EventArgs e)
+   在 System.Windows.Forms.ToolStripItem.HandleMouseUp(MouseEventArgs e)
+   在 System.Windows.Forms.ToolStrip.OnMouseUp(MouseEventArgs mea)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ToolStrip.WndProc(Message& m)
+   在 System.Windows.Forms.MenuStrip.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/1/22 14:22:39软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 477
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 477<---
+
+2026/1/22 15:31:19软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:33:16软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:40:03软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 15:48:14软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:49:14软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:50:31软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:52:31软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:54:29软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 15:57:01软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 15:57:16软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 15:57:22软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 16:03:18软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 16:14:45软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 16:43:27软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 16:46:29软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 16:46:43软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 16:47:05软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 16:51:45软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 16:52:00软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext()<---
+
+2026/1/22 17:25:50软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 18:01:29软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 18:03:21软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 18:06:56软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/22 18:17:21软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.InvalidOperationException: 线程间操作无效: 从不是创建控件“txtReceivedData1”的线程访问它。
+   在 System.Windows.Forms.Control.get_Handle()
+   在 System.Windows.Forms.Control.set_WindowText(String value)
+   在 System.Windows.Forms.TextBoxBase.set_WindowText(String value)
+   在 System.Windows.Forms.Control.set_Text(String value)
+   在 System.Windows.Forms.TextBoxBase.set_Text(String value)
+   在 System.Windows.Forms.TextBox.set_Text(String value)
+   在 LjdCSSampleApp.Frm_主界面.<<UIdataCode>b__30_0>d.MoveNext() 位置 D:\曼赫-导热膏检测程序\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 478<---
+
+2026/1/23 9:09:43软件运行异常
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\曼赫导热膏检测工程文件\二次圆\DetectParams.xml”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 LjdCSSampleApp.XMLHelper.serialize[T](T s, String path) 位置 D:\曼赫导热膏项目文件\曼赫-导热膏检测程序000\曼赫-导热膏检测程序\Winform_C#\XMLHelper.cs:行号 12
+   在 LjdCSSampleApp.Frm_主界面..ctor() 位置 D:\曼赫导热膏项目文件\曼赫-导热膏检测程序000\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 94
+   在 LjdCSSampleApp.Program.Main() 位置 D:\曼赫导热膏项目文件\曼赫-导热膏检测程序000\曼赫-导热膏检测程序\Winform_C#\Program.cs:行号 29
+2026/1/27 9:48:29软件运行异常
+System.ArgumentException: 已添加了具有相同键的项。
+   在 System.ThrowHelper.ThrowArgumentException(ExceptionResource resource)
+   在 System.Collections.Generic.Dictionary`2.Insert(TKey key, TValue value, Boolean add)
+   在 LjdCSSampleApp.Frm_主界面..ctor() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 26
+   在 LjdCSSampleApp.Program.Main() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Program.cs:行号 29
+2026/1/27 9:48:48软件运行异常
+System.ArgumentException: 已添加了具有相同键的项。
+   在 System.ThrowHelper.ThrowArgumentException(ExceptionResource resource)
+   在 System.Collections.Generic.Dictionary`2.Insert(TKey key, TValue value, Boolean add)
+   在 LjdCSSampleApp.Frm_主界面..ctor() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 26
+   在 LjdCSSampleApp.Program.Main() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Program.cs:行号 29
+2026/1/27 9:49:10软件运行异常
+System.ArgumentException: 已添加了具有相同键的项。
+   在 System.ThrowHelper.ThrowArgumentException(ExceptionResource resource)
+   在 System.Collections.Generic.Dictionary`2.Insert(TKey key, TValue value, Boolean add)
+   在 LjdCSSampleApp.Frm_主界面..ctor() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 26
+   在 LjdCSSampleApp.Program.Main() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Program.cs:行号 29
+2026/2/2 9:50:23软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.IO.IOException: 文件“D:\VisionDetect\InspectImage\检测配置.db”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.File.InternalDelete(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1589
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__42_7() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1516
+   在 System.Threading.Tasks.Task.Execute()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.IO.IOException: 文件“D:\VisionDetect\InspectImage\检测配置.db”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.File.InternalDelete(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1589
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__42_7() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 1516
+   在 System.Threading.Tasks.Task.Execute()<---
+
+2026/2/2 14:40:59软件运行异常
+System.ArgumentException: 路径中具有非法字符。
+   在 System.IO.Path.CheckInvalidPathChars(String path, Boolean checkAdditional)
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 255
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/2 14:41:02软件运行异常
+System.ArgumentException: 路径中具有非法字符。
+   在 System.IO.Path.CheckInvalidPathChars(String path, Boolean checkAdditional)
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 255
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/2 14:41:08软件运行异常
+System.ArgumentException: 路径中具有非法字符。
+   在 System.IO.Path.CheckInvalidPathChars(String path, Boolean checkAdditional)
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 255
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/2 17:05:45软件运行异常
+System.IO.DirectoryNotFoundException: 未能找到路径“C:\Aavid_Test\Parameters\CCD\检测配置-圆.csv”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding)
+   在 System.IO.File.InternalReadAllLines(String path, Encoding encoding)
+   在 DeviceInterlock.InterlockManager.ReadCsvAndExtractColumns(String filePath) 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\InterlockManager.cs:行号 189
+   在 LjdCSSampleApp.Frm_主界面.ReRun_Loading() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 898
+   在 LjdCSSampleApp.Frm_主界面..ctor() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Frm_主界面.cs:行号 112
+   在 LjdCSSampleApp.Program.Main() 位置 D:\曼赫\曼赫导热膏项目文件\曼赫-导热膏检测程序\Winform_C#\Program.cs:行号 29
+2026/2/3 14:54:02软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_检测判定.配置文件设置_Load(Object sender, EventArgs e)
+   在 System.Windows.Forms.Form.OnLoad(EventArgs e)
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/4 16:02:15软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_检测判定.配置文件设置_Load(Object sender, EventArgs e)
+   在 System.Windows.Forms.Form.OnLoad(EventArgs e)
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:24:45软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:24:46软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:24:53软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:24:54软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:25:09软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:25:12软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:32:24软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_检测判定.配置文件设置_Load(Object sender, EventArgs e)
+   在 System.Windows.Forms.Form.OnLoad(EventArgs e)
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:32:34软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_检测判定.配置文件设置_Load(Object sender, EventArgs e)
+   在 System.Windows.Forms.Form.OnLoad(EventArgs e)
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:33:06软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:33:34软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_检测判定.配置文件设置_Load(Object sender, EventArgs e)
+   在 System.Windows.Forms.Form.OnLoad(EventArgs e)
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:40软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:41软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:45软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:46软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:47软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:47软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:47软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:47软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:48软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:48软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:48软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:51软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:51软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:51软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:51软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 14:34:51软件运行异常
+System.ArgumentNullException: 值不能为 null。
+参数名: path1
+   在 System.IO.Path.Combine(String path1, String path2)
+   在 SqliteDataLogger..ctor(String dbFilePath)
+   在 昆山曼赫电子科技.Frm_数据查询.button2_Click(Object sender, EventArgs e)
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/2/5 17:06:58软件运行异常
+System.ArgumentOutOfRangeException: InvalidArgument=“0”的值对于“SelectedIndex”无效。
+参数名: SelectedIndex
+   在 System.Windows.Forms.ComboBox.set_SelectedIndex(Int32 value)
+   在 昆山曼赫电子科技.Frm_检测判定.配置文件设置_Load(Object sender, EventArgs e)
+   在 System.Windows.Forms.Form.OnLoad(EventArgs e)
+   在 System.Windows.Forms.Form.OnCreateControl()
+   在 System.Windows.Forms.Control.CreateControl(Boolean fIgnoreVisible)
+   在 System.Windows.Forms.Control.CreateControl()
+   在 System.Windows.Forms.Control.WmShowWindow(Message& m)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.Form.WmShowWindow(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/3/2 10:05:50软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.IO.IOException: 文件“D:\检测数据\68796.db”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.File.InternalDelete(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile()
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__42_7()
+   在 System.Threading.Tasks.Task.Execute()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.IO.IOException: 文件“D:\检测数据\68796.db”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.File.InternalDelete(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile()
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__42_7()
+   在 System.Threading.Tasks.Task.Execute()<---
+
+2026/3/2 10:06:02软件运行异常
+System.AggregateException: 未通过等待任务或访问任务的 Exception 属性观察到任务的异常。因此，终结器线程重新引发了未观察到的异常。 ---> System.IO.IOException: 文件“D:\检测数据\68796.db”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.File.InternalDelete(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile()
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__42_7()
+   在 System.Threading.Tasks.Task.Execute()
+   --- 内部异常堆栈跟踪的结尾 ---
+---> (内部异常 #0) System.IO.IOException: 文件“D:\检测数据\68796.db”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.File.InternalDelete(String path, Boolean checkHost)
+   在 LjdCSSampleApp.Frm_主界面.CleanFile()
+   在 LjdCSSampleApp.Frm_主界面.<>c.<_MeasureEx_ImageExecuted>b__42_7()
+   在 System.Threading.Tasks.Task.Execute()<---
+
+2026/3/5 15:07:35软件运行异常
+System.IO.IOException: 文件“C:\Aavid_Test\Parameters\Common\679593.csv”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding)
+   在 System.IO.File.InternalReadAllLines(String path, Encoding encoding)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCsvAndExtractColumns(String filePath) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 195
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCSVParam() 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 299
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 327
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/3/5 15:07:57软件运行异常
+System.IO.IOException: 文件“C:\Aavid_Test\Parameters\Common\679593.csv”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding)
+   在 System.IO.File.InternalReadAllLines(String path, Encoding encoding)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCsvAndExtractColumns(String filePath) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 195
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCSVParam() 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 299
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 327
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/3/5 15:08:45软件运行异常
+System.IO.IOException: 文件“C:\Aavid_Test\Parameters\Common\679593.csv”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding)
+   在 System.IO.File.InternalReadAllLines(String path, Encoding encoding)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCsvAndExtractColumns(String filePath) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 195
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCSVParam() 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 299
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 327
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/3/5 15:10:02软件运行异常
+System.IO.IOException: 文件“C:\Aavid_Test\Parameters\Common\679593.csv”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding)
+   在 System.IO.File.InternalReadAllLines(String path, Encoding encoding)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCsvAndExtractColumns(String filePath) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 195
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCSVParam() 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 299
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 327
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+2026/3/5 15:10:36软件运行异常
+System.IO.IOException: 文件“C:\Aavid_Test\Parameters\Common\679593.csv”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding)
+   在 System.IO.File.InternalReadAllLines(String path, Encoding encoding)
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCsvAndExtractColumns(String filePath) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 195
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.ReadCSVParam() 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 299
+   在 昆山曼赫电子科技.Frm_表头参数_宝德.button2_Click(Object sender, EventArgs e) 位置 D:\软件安装包\曼赫-导热膏检测程序\Winform_C#\Frm_表头参数_宝德.cs:行号 327
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.Callback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)

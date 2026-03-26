@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<PLCParams xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <StartStopAdd>100</StartStopAdd>
+  <HeartBeatAdd>102</HeartBeatAdd>
+  <ResultWriteAdd>104</ResultWriteAdd>
+  <HeightsWriteAdd>1000</HeightsWriteAdd>
+  <FlatnessWriteAdd>2000</FlatnessWriteAdd>
+  <Ng代码WriteAdd>3400</Ng代码WriteAdd>
+  <Ng细节WriteAdd>3410</Ng细节WriteAdd>
+</PLCParams>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<SystemParam xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PixelResolution>1</PixelResolution>
+  <SaveGrayImage>false</SaveGrayImage>
+  <SaveHeightImage>false</SaveHeightImage>
+  <SaveCSVImage>false</SaveCSVImage>
+  <UseLJS>true</UseLJS>
+  <ReCompile>false</ReCompile>
+  <_ProjectName>_曼赫导热膏厚度检测</_ProjectName>
+  <_ProjectPath>D:\曼赫导热膏检测工程文件</_ProjectPath>
+  <_ProjectFolder>D:\曼赫导热膏检测工程文件\检测配置一次拍照</_ProjectFolder>
+  <_CodeLength>10</_CodeLength>
+  <_CodeJudgeString>123456</_CodeJudgeString>
+  <mes配方同步>true</mes配方同步>
+  <mesEAP同步>false</mesEAP同步>
+  <_Language>简体中文</_Language>
+  <_Mes厂商>鸿海</_Mes厂商>
+</SystemParam>
