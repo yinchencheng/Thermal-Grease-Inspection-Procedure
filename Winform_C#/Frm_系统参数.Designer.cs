@@ -337,6 +337,11 @@
             0,
             0,
             0});
+            this.numericUpDown3.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown3.Name = "numericUpDown3";
             this.numericUpDown3.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown3.TabIndex = 78;
@@ -357,6 +362,11 @@
             0,
             0,
             0});
+            this.numericUpDown4.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown4.Name = "numericUpDown4";
             this.numericUpDown4.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown4.TabIndex = 80;
@@ -386,6 +396,11 @@
             0,
             0,
             0});
+            this.numericUpDown5.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown5.Name = "numericUpDown5";
             this.numericUpDown5.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown5.TabIndex = 82;
@@ -424,6 +439,11 @@
             0,
             0,
             0});
+            this.numericUpDown6.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown6.Name = "numericUpDown6";
             this.numericUpDown6.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown6.TabIndex = 89;
@@ -453,6 +473,11 @@
             0,
             0,
             0});
+            this.numericUpDown7.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown7.Name = "numericUpDown7";
             this.numericUpDown7.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown7.TabIndex = 87;
@@ -482,6 +507,11 @@
             0,
             0,
             0});
+            this.numericUpDown8.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown8.Name = "numericUpDown8";
             this.numericUpDown8.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown8.TabIndex = 85;
@@ -539,6 +569,11 @@
             0,
             0,
             0});
+            this.numericUpDown9.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown9.Name = "numericUpDown9";
             this.numericUpDown9.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown9.TabIndex = 100;
@@ -568,6 +603,11 @@
             0,
             0,
             0});
+            this.numericUpDown10.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown10.Name = "numericUpDown10";
             this.numericUpDown10.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown10.TabIndex = 98;
@@ -597,6 +637,11 @@
             0,
             0,
             0});
+            this.numericUpDown11.Minimum = new decimal(new int[] {
+            65536,
+            0,
+            0,
+            -2147483648});
             this.numericUpDown11.Name = "numericUpDown11";
             this.numericUpDown11.Size = new System.Drawing.Size(72, 21);
             this.numericUpDown11.TabIndex = 96;

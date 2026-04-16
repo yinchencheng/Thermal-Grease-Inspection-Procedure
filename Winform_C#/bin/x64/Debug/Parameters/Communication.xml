@@ -14,16 +14,16 @@
   <TcpServerIpAddress>127.0.0.1</TcpServerIpAddress>
   <TcpServerIpPort>9600</TcpServerIpPort>
   <ImagePath>D:\检测图片</ImagePath>
-  <CSVSavePath>D:\检测数据</CSVSavePath>
-  <productName>检测配置</productName>
+  <CSVSavePath>D:\历史数据</CSVSavePath>
+  <productName>0P06D10047-1</productName>
   <DeviceCamNum>1</DeviceCamNum>
-  <m串口号1>COM5</m串口号1>
+  <m串口号1>COM3</m串口号1>
   <m波特率1>115200</m波特率1>
-  <m串口号2>COM3</m串口号2>
+  <m串口号2>COM2</m串口号2>
   <m波特率2>115200</m波特率2>
-  <mesurl>http://10.184.0.177:9004</mesurl>
-  <snCheckApi>/apis/sfc/equipment/checkroute</snCheckApi>
-  <updatesfcApi>/apis/sfc/equipment/updatesfc</updatesfcApi>
-  <dataLoadApi>/apis/sfc/equipment/upload</dataLoadApi>
-  <setDownApi>/apis/sfc/equipment/getsetting</setDownApi>
+  <mesurl />
+  <snCheckApi />
+  <updatesfcApi />
+  <dataLoadApi>http://10.20.7.22/Auras_MZ/Service.asmx?op=MZ_Data_Insert</dataLoadApi>
+  <setDownApi />
 </Communication>

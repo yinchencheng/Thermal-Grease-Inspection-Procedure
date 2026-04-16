@@ -84,9 +84,9 @@ namespace 昆山曼赫电子科技
         /// <summary>
         /// 非limit类数据（测试结果、实测值等）
         /// </summary>
-        public List<FieldItems> Test_list { get; set; } = new List<FieldItems>();
+        //public List<FieldItems> Test_list { get; set; } = new List<FieldItems>();
 
-
+        public List<string> Test_list { get; set; } = new List<string>();
         /// <summary>
         /// 客户端参数校验方法（解决编译错误的核心）
         /// </summary>

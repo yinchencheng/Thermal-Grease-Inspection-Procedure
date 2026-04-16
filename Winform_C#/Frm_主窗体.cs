@@ -51,8 +51,6 @@ namespace LjdCSSampleApp
         private ushort m触发顺序逻辑 = 0;
 
         bool m条码响应 = true;
-
-        public static RegisterHelper.DeviceName deviceName = new RegisterHelper.DeviceName();
         // 创建日志记录器
         /// <summary>
         /// 主窗体构造函数
@@ -67,17 +65,7 @@ namespace LjdCSSampleApp
             timer3.Interval = 60 * 1000 * 1000;
             logger = new ColoredLogger(logShowBoxs, 50, true);
             LogBilingual(LogType.Info,"", "日志系统初始化完成", false);
-            if (!RegisterHelper.CheckAuthorization(ref deviceName))
-            {
-                Frm_软件注册 frm_ = new Frm_软件注册();
-                frm_.ShowDialog();
-                if (!RegisterHelper.CheckAuthorization(ref deviceName))
-                {
-                    logger.Error("软件验证失败", true);
-                    Environment.Exit(1);
-                }
-            }
-            toolStripStatusLabel2.Text = RegisterHelper.ShowRemainingAuthTips(deviceName);
+            toolStripStatusLabel2.Text = RegisterHelper.ShowRemainingAuthTips();
             SystemLoadCartoon();
             try
             {
@@ -511,7 +499,7 @@ namespace LjdCSSampleApp
                     substring = "";
                 }
 
-                LogBilingual(LogType.Info, $"{Parameters.communication.m串口号2}:{Parameters.communication.m波特率2}: {data}", "扫码抢接收数据:", false);
+                LogBilingual(LogType.Info, $"{Parameters.communication.m串口号2}:{Parameters.communication.m波特率2}: {data}", "扫码枪接收数据:", false);
                 SerialDataReceived?.Invoke(this, data);
                 UIdataCode();
                 if (currentUserRole == "开发员")
@@ -624,7 +612,7 @@ namespace LjdCSSampleApp
                             PLCCommunication._networkTcpDevice.Write("3500", receivedDataCode);
                         }
                     }
-                    if(!Parameters.systemParam.mes启用)
+                    if(!Parameters.systemParam.mes启用 || Parameters.systemParam._Mes厂商=="泽鸿")
                     {
                         substring = receivedDataCode;
                     }
@@ -1299,7 +1287,14 @@ namespace LjdCSSampleApp
                 bool m直径检测结果 = true;
                 bool m面积检测结果 = true;
                 bool m凹坑检测结果 = true;
-
+                bool m产品定位结果 = true;
+                double CircleDistance = 0;
+                double d长度 = 0;
+                double d宽度 = 0;
+                double d面积 = 0;
+                double d凹坑 = 0;
+                double d直径 = 0;
+                double d定位 = 0;
                 string TestResult = "Pass";
                 string NgCode = ""; // 合格时为空
                 StringBuilder CodeDetail = new StringBuilder();
@@ -1367,30 +1362,37 @@ namespace LjdCSSampleApp
                 double[] heights均值 = averages.ToArray();
                 Parameters.detectParams.m高度工具数 = heights均值.Length;
                 Parameters.detectParams.m高度测量数 = heights高度.Length;
-                // 提取平面度数据并写入PLC\
+                // 提取数据
                 List<double> FlatnessList = new List<double>();
-                double CircleDistance = 0;
-                double d长度 = 0;
-                double d宽度 = 0;
-                double d面积 = 0;
-                double d凹坑 = 0;
-                double d直径 = 0;
+                
                 for (ushort i = 0; i < resultText.Length; i++)
                 {
+                    Extract相似度WithRegex(ref d定位, resultText[i]);
                     ExtractFlatnessWithRegex(ref FlatnessList, resultText[i]);
-                    ExtractThermalPasteArea(ref d面积, resultText[i]);
+                    //ExtractThermalPasteArea(ref d面积, resultText[i]);
                     ExtractThermalArea(ref d凹坑, resultText[i]);
 
                     if (!Parameters.detectParams.m方形导热膏)
                     {
                         ExtractPosizationWithCircle(ref CircleDistance, resultText[i]);
                         ExtractThermalPasteDiameter(ref d直径, resultText[i]);
+                        d面积 = CircleDistance * CircleDistance * Math.PI / 4;
                     }
                     else
                     {
                         ExtractPosizationWithHeight(ref d长度, resultText[i]);
                         ExtractPosizationWithWight(ref d宽度, resultText[i]);
+                        d面积 = d长度 * d宽度;
                     }
+                }
+                if (d定位 < 40)
+                {
+                    m产品定位结果 = false;
+                    LogBilingual(LogType.Error, $"NG:{d定位.ToString("f4")}", $"定位检测结果", false);
+                }
+                else
+                {
+                    LogBilingual(LogType.Info, $"OK:{d定位.ToString("f4")}", $"定位检测结果", false);
                 }
                 // 根据规格判断导热膏检测结果
                 if (!Parameters.detectParams.m方形导热膏)
@@ -1398,9 +1400,9 @@ namespace LjdCSSampleApp
                     m直径检测结果 = d直径 >= Parameters.detectParams.m检测规格下限[0] && d直径 <= Parameters.detectParams.m检测规格上限[0];
                     // 日志记录
                     if (m直径检测结果)
-                        LogBilingual(LogType.Info, $"OK:{d直径.ToString("f4")}", $"直径结果:{d直径.ToString("f4")}", false);
+                        LogBilingual(LogType.Info, $"OK:{d直径.ToString("f4")}", $"直径检测结果", false);
                     else
-                        LogBilingual(LogType.Error, $"NG:{d直径.ToString("f4")}", $"直径结果", false);
+                        LogBilingual(LogType.Error, $"NG:{d直径.ToString("f4")}", $"直径检测结果", false);
                 }
                 else
                 {
@@ -1408,28 +1410,28 @@ namespace LjdCSSampleApp
                     m宽度检测结果 = d宽度 >= Parameters.detectParams.m检测规格下限[2] && d宽度 <= Parameters.detectParams.m检测规格上限[2];
                     // 日志记录
                     if (m长度检测结果)
-                        LogBilingual(LogType.Info, $"OK:{d长度.ToString("f4")}", $"长度结果:{d长度.ToString("f4")}", false);
+                        LogBilingual(LogType.Info, $"OK:{d长度.ToString("f4")}", $"长度检测结果", false);
                     else
-                        LogBilingual(LogType.Error, $"NG:{d长度.ToString("f4")}", $"长度结果", false);
+                        LogBilingual(LogType.Error, $"NG:{d长度.ToString("f4")}", $"长度检测结果", false);
 
                     if (m宽度检测结果)
-                        LogBilingual(LogType.Info, $"OK:{d宽度.ToString("f4")}", $"宽度结果:{d宽度.ToString("f4")}", false);
+                        LogBilingual(LogType.Info, $"OK:{d宽度.ToString("f4")}", $"宽度检测结果", false);
                     else
-                        LogBilingual(LogType.Error, $"NG:{d宽度.ToString("f4")}", $"宽度结果", false);
+                        LogBilingual(LogType.Error, $"NG:{d宽度.ToString("f4")}", $"宽度检测结果", false);
                 }
                 m面积检测结果 = d面积 >= Parameters.detectParams.m检测规格下限[3] && d面积 <= Parameters.detectParams.m检测规格上限[3];
                 m凹坑检测结果 = d凹坑 >= Parameters.detectParams.m检测规格下限[4] && d凹坑 <= Parameters.detectParams.m检测规格上限[4];
 
                 // 日志记录
                 if (m面积检测结果)
-                    LogBilingual(LogType.Info, $"OK:{d面积.ToString("f4")}", $"面积结果:{d面积.ToString("f4")}", false);
+                    LogBilingual(LogType.Info, $"OK:{d面积.ToString("f4")}", $"面积检测结果", false);
                 else
-                    LogBilingual(LogType.Error, $"NG:{d面积.ToString("f4")}", $"面积结果", false);
+                    LogBilingual(LogType.Error, $"NG:{d面积.ToString("f4")}", $"面积检测结果", false);
 
                 if (m凹坑检测结果)
-                    LogBilingual(LogType.Info, $"OK:{d凹坑.ToString("f4")}", $"凹坑结果:{d凹坑.ToString("f4")}", false);
+                    LogBilingual(LogType.Info, $"OK:{d凹坑.ToString("f4")}", $"凹凸检测结果", false);
                 else
-                    LogBilingual(LogType.Error, $"NG:{d凹坑.ToString("f4")}", $"凹坑结果", false);
+                    LogBilingual(LogType.Error, $"NG:{d凹坑.ToString("f4")}", $"凹凸检测结果", false);
                 double[] heights平面度 = FlatnessList.ToArray();
                 for (ushort i = 0; i < heights平面度.Length; i++)
                 {
@@ -1452,15 +1454,11 @@ namespace LjdCSSampleApp
                 double flatnesssMin = heights平面度.Min(x => (double)x);
                 double flatnesssMax = heights平面度.Max(x => (double)x);
 
-
                 if (Parameters.detectParams.m高度数据保存)
                 {
                     for (ushort i = 0; i < averages.Count; i++)
                     {
-                        if (averages[i] > Parameters.detectParams.m高度上限[i] || averages[i] < Parameters.detectParams.m高度下限[i]
-                            //||heightsMin / 1000.0 > Parameters.detectParams.m高度Max || heightsMin / 1000.0 < Parameters.detectParams.m高度Min 
-                            //|| heightsMax / 1000.0 > Parameters.detectParams.m高度Max || heightsMax / 1000.0 < Parameters.detectParams.m高度Min
-                            )//高度NG
+                        if (averages[i] > Parameters.detectParams.m高度上限[i] || averages[i] < Parameters.detectParams.m高度下限[i])//高度NG
                         {
                             m高度均值结果 = false;
                             NgCode = "C18";
@@ -1468,14 +1466,12 @@ namespace LjdCSSampleApp
                             {
                                 CodeDetail.Append(",");
                             }
-                            CodeDetail.Append("高度" + (i * 25 + 1) + "-" + ((i + 1) * 25) + "均值不良");
-                            LogBilingual(LogType.Error,$"{i}:NG ,{averages[i].ToString("f4")}", $"高度均值检测结果", false);
-                            //logger.Error($"高度检测结果NG,MAX:{heightsMax / 1000.0},MIN:{heightsMin / 1000.0},Average:{heightsAvg / 1000.0}", false);
+                            CodeDetail.Append("高度" + (i + 1) + "均值不良");
+                            LogBilingual(LogType.Error,$"{i+1}:NG ,{averages[i].ToString("f4")}", $"高度均值检测结果", false);
                         }
                         else
                         {
-                            LogBilingual(LogType.Info, $"{i}:OK ,{averages[i].ToString("f4")}", $"高度均值检测结果", false);
-                            //logger.Info($"高度检测结果OK,MAX:{heightsMax / 1000.0},MIN:{heightsMin / 1000.0},Average:{heightsAvg / 1000.0}", false);
+                            LogBilingual(LogType.Info, $"{i+1}:OK ,{averages[i].ToString("f4")}", $"高度均值检测结果", false);
                         }
                     }
                 }
@@ -1529,7 +1525,12 @@ namespace LjdCSSampleApp
                         break;
                     }
                 }
-                if (_MeasureEx.IsJudgeAllOK && m位置度总结果 && m高度均值结果 && m平面度均值结果 && m平面度均值结果)
+                if (_MeasureEx.IsJudgeAllOK 
+                    && m位置度总结果 && m高度均值结果 && m平面度均值结果 
+                    && m长度检测结果 && m产品定位结果 && m直径检测结果 
+                    && m凹坑检测结果 && m同心度总结果 && m面积检测结果
+                    && m宽度检测结果
+                    )
                 {
                     m检测总结果 = true;
                 }
@@ -1771,102 +1772,64 @@ namespace LjdCSSampleApp
                             }
                             request.Testtime = prodectDetectTime.ToString("yyyy-MM-dd HH:mm:ss"); // 起始时间（API范例格式）        
 
-                            request.Test_list.AddRange(new List<FieldItems>
+                            request.Test_list.AddRange(new List<string>
                             {
-                                new FieldItems { Name = "TestHeightsResult", Unit = "bool", Value = (m平面度均值结果 == true) ? "OK" : "NG" },
-                                new FieldItems { Name = "TestFlatnessResult", Unit = "bool", Value = (m高度均值结果 == true) ? "OK" : "NG"},
-                                new FieldItems { Name = "TestConcentricityResult", Unit = "bool", Value = (m同心度总结果 == true) ? "OK" : "NG"},
-                                new FieldItems { Name = "TestPosizationResult", Unit = "bool", Value = (m位置度总结果 == true) ? "OK" : "NG" },
 
-                                new FieldItems { Name = "TestLengthResult", Unit = "bool", Value = (m长度检测结果 == true) ? "OK" : "NG" },
-                                new FieldItems { Name = "TestWidthResult", Unit = "bool", Value = (m宽度检测结果 == true) ? "OK" : "NG"},
-                                new FieldItems { Name = "TestDiameterResult", Unit = "bool", Value = (m直径检测结果 == true) ? "OK" : "NG"},
-                                new FieldItems { Name = "TestAreaResult", Unit = "bool", Value = (m面积检测结果 == true) ? "OK" : "NG" },
-                                new FieldItems { Name = "TestdefectAreaResult", Unit = "bool", Value = (m凹坑检测结果 == true) ? "OK" : "NG" },
+                                $"TestHeightsResult={(m平面度均值结果 ? "OK" : "NG")}",
+                                $"TestFlatnessResult={(m高度均值结果 ? "OK" : "NG")}",
+                                $"TestConcentricityResult={(m同心度总结果 ? "OK" : "NG")}",
+                                $"TestPosizationResult={(m位置度总结果 ? "OK" : "NG")}",
+                                $"TestLengthResult={(m长度检测结果 ? "OK" : "NG")}",
+                                $"TestWidthResult={(m宽度检测结果 ? "OK" : "NG")}",
+                                $"TestDiameterResult={(m直径检测结果 ? "OK" : "NG")}",
+                                $"TestAreaResult={(m面积检测结果 ? "OK" : "NG")}",
+                                $"TestdefectAreaResult={(m凹坑检测结果 ? "OK" : "NG")}",
+                                $"TestHeightsResult={(m平面度均值结果 ? "OK" : "NG")}",
+                                $"TestFlatnessResult={(m高度均值结果 ? "OK" : "NG")}",
+                                $"TestConcentricityResult={(m同心度总结果 ? "OK" : "NG")}",
+                                $"TestPosizationResult={(m位置度总结果 ? "OK" : "NG")}",
+                                $"Length={d长度}",
+                                $"Width={d宽度}",
+                                $"Diameter={d直径}",
+                                $"Area={d面积}",
+                                $"defectArea={d凹坑}",
+                                $"Concentricity={CircleDistance}",
+                                $"HeightsAverage={heightsAvg}",
+                                $"HeightsMax={heightsMax}",
+                                $"HeightsMin={heightsMin}",
+                                $"FlatnessAverage={flatnesssAvg}",
+                                $"FlatnessMax={flatnesssMax}",
+                                $"FlatnessMin={flatnesssMin}",
 
-                                new FieldItems { Name = "Length", Unit = "mm", Value = d长度 },
-                                new FieldItems { Name = "Width", Unit = "mm", Value = d宽度 },
-                                new FieldItems { Name = "Diameter", Unit = "mm", Value = d直径 },
-                                new FieldItems { Name = "Area", Unit = "mm²", Value = d面积 },
-                                new FieldItems { Name = "defectArea", Unit  = "mm²", Value = d凹坑 },
-
-                                new FieldItems { Name = "Concentricity", Unit = "mm", Value = CircleDistance }, // 同心度实测值（非limit）
-                                new FieldItems { Name = "HeightsAverage", Unit = "mm", Value = heightsAvg },
-                                new FieldItems { Name = "HeightsMax", Unit = "mm", Value = heightsMax },
-                                new FieldItems { Name = "HeightsMin", Unit = "mm", Value = heightsMin },
-                                new FieldItems { Name = "FlatnessAverage", Unit = "mm", Value = flatnesssAvg },
-                                new FieldItems { Name = "FlatnessMax", Unit = "mm", Value = flatnesssMax },
-                                new FieldItems { Name = "FlatnessMin", Unit  = "mm", Value = flatnesssMin }
-                           });
+                            });
 
                             // 高度数组（按索引命名，区分每个测点）
                             for (int i = 0; i < heights高度.Length; i++)
                             {
-                                request.Test_list.Add(new FieldItems
-                                {
-                                    Name = $"Heights_{i}", // 如Heights_0、Heights_1
-                                    Unit = "mm",
-                                    Value = heights高度[i]
-                                });
+                                request.Test_list.Add( $"Heights_{i}:{heights高度[i]}");
                             }
 
-                            // 平面度数组
+                            //// 平面度数组
                             for (int i = 0; i < heights平面度.Length; i++)
                             {
-                                request.Test_list.Add(new FieldItems
-                                {
-                                    Name = $"Flatness_{i}",
-                                    Unit = "mm",
-                                    Value = heights平面度[i]
-                                });
+                                request.Test_list.Add($"Flatness_{i}:{heights平面度[i]}");
                             }
 
                             // 位置度X/Y偏差数组
                             for (int i = 0; i < xPosizations.Length; i++)
                             {
-                                request.Test_list.Add(new FieldItems { Name = $"DeltaX_{i}", Unit = "mm", Value = xPosizations[i] });
-                                request.Test_list.Add(new FieldItems { Name = $"DeltaY_{i}", Unit = "mm", Value = yPosizations[i] });
+                                request.Test_list.Add($"DeltaX_{i}:{xPosizations[i]}");
+                                request.Test_list.Add($"DeltaY_{i}:{yPosizations[i]}");
                             }
 
-                            // ========== 3. 处理Limit/上下限字段 → 放入setting ==========
-                            // 基础Limit字段
-                            request.Test_list.AddRange(new List<FieldItems>
-                            {
-                                new FieldItems { Name = "ConcentricityLimit", Unit = "mm", Value = Parameters.detectParams.m位置度上限[9] },
-                            });
-
-                            // 高度上下限（数组整体传入，或按索引拆分）
-                            request.Test_list.Add(new FieldItems { Name = "HeightsUpperLimits", Unit = "mm", Value = Parameters.detectParams.m高度上限 });
-                            request.Test_list.Add(new FieldItems { Name = "HeightsLowerLimits", Unit = "mm", Value = Parameters.detectParams.m高度下限 });
-
-                            // 平面度上下限
-                            request.Test_list.Add(new FieldItems { Name = "FlatnessUpperLimits", Unit = "mm", Value = Parameters.detectParams.m平面度上限 });
-                            request.Test_list.Add(new FieldItems { Name = "FlatnessLowerLimits", Unit = "mm", Value = Parameters.detectParams.m平面度下限 });
-
-                            // 位置度X/Y上下限（先初始化数组，再添加）
-                            double[] XUpperLimits = new double[4];
-                            double[] XLowerLimits = new double[4];
-                            double[] YUpperLimits = new double[4];
-                            double[] YLowerLimits = new double[4];
-                            for (int i = 0; i < 4; i++)
-                            {
-                                XUpperLimits[i] = Parameters.detectParams.m位置度上限[i];
-                                XLowerLimits[i] = Parameters.detectParams.m位置度下限[i];
-                                YUpperLimits[i] = Parameters.detectParams.m位置度上限[i + 4];
-                                YLowerLimits[i] = Parameters.detectParams.m位置度下限[i + 4];
-                            }
-                            request.Test_list.Add(new FieldItems { Name = "XUpperLimits", Unit = "mm", Value = XUpperLimits });
-                            request.Test_list.Add(new FieldItems { Name = "XLowerLimits", Unit = "mm", Value = XLowerLimits });
-                            request.Test_list.Add(new FieldItems { Name = "YUpperLimits", Unit = "mm", Value = YUpperLimits });
-                            request.Test_list.Add(new FieldItems { Name = "YLowerLimits", Unit = "mm", Value = YLowerLimits });
                             var  errorMsg = await mesClient.UploadMachineDataAsync泽鸿(Parameters.communication.dataLoadApi, request);
-                            if (!string.IsNullOrEmpty(errorMsg))
+                            if (errorMsg == "0")
                             {
                                 LogBilingual(LogType.Error, $"{errorMsg}", "上传检测数据失败,请检查网络通讯", false);
                             }
                             else
                             {
-                                LogBilingual(LogType.Error, $"{errorMsg}", "上传检测数据成功！MES提示", false);
+                                LogBilingual(LogType.Success, $"{errorMsg}", "上传检测数据成功！MES提示", false);
                             }
                         }
                         catch (Exception ex)
@@ -2285,7 +2248,6 @@ namespace LjdCSSampleApp
                         {
                             File.Delete(i.FullName);      //删除指定文件
                         }
-
                     }
                 }
             }
@@ -2327,36 +2289,58 @@ namespace LjdCSSampleApp
         /// <returns>高度值数组</returns>
         static void ExtractHeightsWithRegex(ref List<double> heights, ref List<double> heightsAverage, string input)
         {
-            // 匹配模式：平均高度 后面跟着数字（可能包含小数点）
-            Regex regex = new Regex(@"平均高度\s+(\d+\.\d+)");
-            MatchCollection matches = regex.Matches(input);
-            double currentAverage = 0.0;
+            // 核心：先匹配 导热膏高度 区块，再提取区块内所有高度值
+            var blockMatch = Regex.Match(input, @"导热膏高度([\s\S]*?)(?=\r\n\r\n|$)");
+            if (!blockMatch.Success) return;
+
+            // 在导热膏区块内部，提取所有平均高度数值
+            var matches = Regex.Matches(blockMatch.Value, @"平均高度\s+(\d+\.\d+)");
+
             List<double> averages = new List<double>();
 
             foreach (Match match in matches)
             {
-                if (match.Groups[1].Success)
+                if (double.TryParse(match.Groups[1].Value, out double height))
                 {
-                    if (float.TryParse(match.Groups[1].Value, out float height))
-                    {
-                        double processedHeight = (double)(((short)(height * 1000)) / 1000.0);
-                        // 添加到列表
-                        heights.Add(processedHeight);
-                        averages.Add(processedHeight); // 转换为short类型并乘以1000
-                        if (heights.Count > 0)
-                        {
-                            currentAverage = Math.Truncate(averages.Sum() / averages.Count * 10000) / 10000;
-                        }
-                    }
-
+                    // 保留 3 位小数（和你原有逻辑一致）
+                    double processedHeight = Math.Truncate(height * 1000) / 1000.0;
+                    heights.Add(processedHeight);
+                    averages.Add(processedHeight);
                 }
-
             }
-            if (currentAverage != 0)
+
+            // 计算总平均值（保留4位小数）
+            if (averages.Count > 0)
             {
-                heightsAverage.Add(currentAverage);
+                double totalAvg = Math.Truncate(averages.Sum() / averages.Count * 10000) / 10000;
+                heightsAverage.Add(totalAvg);
             }
         }
+        /// <summary>
+        /// 使用正则表达式提取平面度值
+        /// </summary>
+        /// <param name="input">输入字符串</param>
+        /// <returns>平面度值数组</returns>
+        static bool Extract相似度WithRegex(ref double Value, string input)
+        {
+            // 正则规则：匹配导热膏面积 + 任意字符 + 面积 + 空格 + 数值（整数.小数）
+            // \s* 匹配任意空白符，\d+ 匹配整数部分，\.\d+ 匹配小数部分
+            Regex regex = new Regex(@"产品定位[\s\S]+?相似度\s*(\d+\.\d+)");
+            Match match = regex.Match(input);
+
+            // 验证匹配成功且数值组有效
+            if (match.Success && match.Groups[1].Success)
+            {
+                // 解析为double，保证精度且避免溢出
+                if (double.TryParse(match.Groups[1].Value, out double extractedArea))
+                {
+                    Value = extractedArea;
+                    return true;
+                }
+            }
+            return false;
+        }
+
 
         /// <summary>
         /// 使用正则表达式提取平面度值
@@ -2434,7 +2418,7 @@ namespace LjdCSSampleApp
         {
             // 正则规则：匹配导热膏面积 + 任意字符 + 面积 + 空格 + 数值（整数.小数）
             // \s* 匹配任意空白符，\d+ 匹配整数部分，\.\d+ 匹配小数部分
-            Regex regex = new Regex(@"导热膏凹坑[\s\S]+?面积\s*(\d+\.\d+)");
+            Regex regex = new Regex(@"导热膏凹凸[\s\S]+?面积\s*(\d+\.\d+)");
             Match match = regex.Match(input);
 
             // 验证匹配成功且数值组有效
@@ -2451,7 +2435,7 @@ namespace LjdCSSampleApp
         }
         private void ExtractPosizationWithHeight(ref double value, string input)
         {
-            Regex regex = new Regex(@"导热膏长度[\s\S]+?平均\s+(\d+\.\d+)");
+            Regex regex = new Regex(@"导热膏长度[\s\S]+?基准平行距离\s+(\d+\.\d+)");
             MatchCollection matches = regex.Matches(input);
 
             foreach (Match match in matches)
@@ -2470,7 +2454,7 @@ namespace LjdCSSampleApp
         private void ExtractPosizationWithWight(ref double value, string input)
         {
             // 正则规则：匹配「导热膏宽度」后任意字符（换行/空格）+「平均」+ 空格 + 数字（整数+小数）
-            Regex regex = new Regex(@"导热膏宽度[\s\S]+?平均\s+(\d+\.\d+)");
+            Regex regex = new Regex(@"导热膏宽度[\s\S]+?基准平行距离\s+(\d+\.\d+)");
             Match match = regex.Match(input); // 单次匹配即可，无需Matches
 
             if (match.Success && match.Groups[1].Success)
@@ -2488,11 +2472,11 @@ namespace LjdCSSampleApp
         /// <param name="diameterValue">输出参数：提取到的直径值</param>
         /// <param name="input">输入文本</param>
         /// <returns>是否提取成功</returns>
-        private bool ExtractThermalPasteDiameter(ref double diameterValue, string input)
+        private void ExtractThermalPasteDiameter(ref double diameterValue, string input)
         {
-            // 正则规则：匹配导热膏直径 + 任意字符 + 直径 + 空格 + 数值（整数/小数）
-            // (\d+(\.\d+)?) 兼容 0.000、123、456.789 等格式
-            Regex regex = new Regex(@"导热膏直径[\s\S]+?直径\s*(\d+(\.\d+)?)");
+            Regex regex = new Regex(@"导热膏直径[\s\S]+?直径\s+(\d+\.\d+)");
+            //Regex regex = new Regex(@"导热膏直径[\s\S]*?直径\s*(\d+\.?\d*)");
+            // Regex regex = new Regex(@"c[\s\S]+?c\s*(\d+(\.\d+)?)");
             Match match = regex.Match(input);
 
             // 验证匹配成功且数值组有效
@@ -2502,13 +2486,9 @@ namespace LjdCSSampleApp
                 if (double.TryParse(match.Groups[1].Value, out double extractedDiameter))
                 {
                     diameterValue = extractedDiameter;
-                    return true;
                 }
             }
 
-            // 提取失败时重置为0
-            diameterValue = 0;
-            return false;
         }
         /// <summary>
         /// 编辑工具菜单点击事件
@@ -3220,7 +3200,7 @@ namespace LjdCSSampleApp
 
         private void timer3_Tick(object sender, EventArgs e)
         {
-            toolStripStatusLabel2.Text = RegisterHelper.ShowRemainingAuthTips(deviceName);
+            toolStripStatusLabel2.Text = RegisterHelper.ShowRemainingAuthTips();
         }
     }
 }

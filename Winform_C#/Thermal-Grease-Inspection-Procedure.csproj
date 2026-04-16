@@ -91,6 +91,10 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\SampleWrapper\bin\x64\Debug\LjdSampleWrapper.dll</HintPath>
     </Reference>
+    <Reference Include="LogHelper, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\x64\Debug\LogHelper.dll</HintPath>
+    </Reference>
     <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
       <HintPath>..\packages\Newtonsoft.Json.13.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
     </Reference>
@@ -124,6 +128,10 @@
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml" />
     <Reference Include="WindowsBase" />
+    <Reference Include="XMLHelper, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\x64\Debug\XMLHelper.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="CatchExceptionInfo.cs" />
@@ -133,12 +141,6 @@
     </Compile>
     <Compile Include="Frm_表头参数_鸿海.Designer.cs">
       <DependentUpon>Frm_表头参数_鸿海.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Frm_软件注册.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Frm_软件注册.Designer.cs">
-      <DependentUpon>Frm_软件注册.cs</DependentUpon>
     </Compile>
     <Compile Include="InterlockManager.cs" />
     <Compile Include="Frm_用户管理.cs">
@@ -205,7 +207,6 @@
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SerialPortManager .cs" />
-    <Compile Include="XMLHelper.cs" />
     <Compile Include="Frm_表头参数.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -247,9 +248,6 @@
       <DependentUpon>Frm_表头参数_宝德.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Frm_表头参数_鸿海.resx" />
-    <EmbeddedResource Include="Frm_软件注册.resx">
-      <DependentUpon>Frm_软件注册.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <SubType>Designer</SubType>

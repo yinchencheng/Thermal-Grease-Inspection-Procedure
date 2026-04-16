@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<SystemParam xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PixelResolution>1</PixelResolution>
+  <SaveGrayImage>false</SaveGrayImage>
+  <SaveHeightImage>false</SaveHeightImage>
+  <SaveCSVImage>false</SaveCSVImage>
+  <UseLJS>true</UseLJS>
+  <ReCompile>false</ReCompile>
+  <_ProjectName>_曼赫导热膏厚度检测</_ProjectName>
+  <_ProjectPath>D:\曼赫导热膏检测工程文件</_ProjectPath>
+  <_ProjectFolder>检测配置</_ProjectFolder>
+  <_CodeLength>10</_CodeLength>
+  <_CodeJudgeString>123456</_CodeJudgeString>
+  <mes启用>false</mes启用>
+  <mesOnline>false</mesOnline>
+  <mesEAP同步>true</mesEAP同步>
+  <_Language>简体中文</_Language>
+  <_Mes厂商>宝德</_Mes厂商>
+  <PLC类型>2</PLC类型>
+  <CCD管控参数Path>C:\\Aavid_Test\\Parameters\\CCD</CCD管控参数Path>
+  <InterlocPath>C:\Aavid_Test\Test_Programs\Interlock.txt</InterlocPath>
+  <Series_CRCPath>C:\Aavid_Test\Test_Programs\Series_CRC.txt</Series_CRCPath>
+</SystemParam>

@@ -21,7 +21,16 @@ namespace 昆山曼赫电子科技
         /// <param name="mesBaseUrl">MES服务基础地址（如http://192.168.1.100:8080）</param>
         public MESApiClient鸿海(string mesBaseUrl)
         {
-            _baseUrl = mesBaseUrl.TrimEnd('/');
+            // 确保BaseUrl包含协议前缀
+            string trimmedUrl = mesBaseUrl.TrimEnd('/');
+            if (!trimmedUrl.StartsWith("http://", StringComparison.OrdinalIgnoreCase) && !trimmedUrl.StartsWith("https://", StringComparison.OrdinalIgnoreCase))
+            {
+                _baseUrl = "http://" + trimmedUrl;
+            }
+            else
+            {
+                _baseUrl = trimmedUrl;
+            }
             _httpClient = new HttpClient();
             _httpClient.DefaultRequestHeaders.Accept.Add(new System.Net.Http.Headers.MediaTypeWithQualityHeaderValue("application/json"));
             _httpClient.Timeout = TimeSpan.FromSeconds(100); // 超时时间
@@ -263,46 +272,171 @@ namespace 昆山曼赫电子科技
         {
             try
             {
-                var cts = new CancellationTokenSource(TimeSpan.FromSeconds(1));
+                var cts = new CancellationTokenSource(TimeSpan.FromSeconds(10));
                 // 客户端参数校验
                 var (isValid, validateMsg) = request.Validate();
                 if (!isValid)
                     return "1";
 
-                // 构建API路径
-                string apiUrl = $"{_baseUrl}{api}";
-                // 序列化请求参数
-                string jsonContent = JsonConvert.SerializeObject(request, Formatting.None);
-                Frm_主窗体.logger.Info($"请求参数：{jsonContent}", false);
-                StringContent httpContent = new StringContent(jsonContent, Encoding.UTF8, "application/json");
+                // 构建API路径 - 检测api是否为完整URL
+                string apiUrl;
+                if (Uri.TryCreate(api, UriKind.Absolute, out Uri absoluteUri))
+                {
+                    // api是完整URL,直接使用
+                    apiUrl = api;
+                }
+                else
+                {
+                    // api是相对路径,与baseUrl拼接
+                    apiUrl = $"{_baseUrl}{api}";
+                }
+
+                // 判断是否为Web Service (.asmx) 接口
+                bool isWebService = apiUrl.Contains(".asmx");
+
+                // 记录请求URL和类型
+                //Frm_主窗体.logger.Info($"请求URL: {apiUrl}", false);
+                //Frm_主窗体.logger.Info($"接口类型: {(isWebService ? "Web Service (SOAP)" : "RESTful API (JSON)")}", false);
+
+                StringContent httpContent;
+
+                if (isWebService)
+                {
+                    // Web Service 调用 - 使用 SOAP 格式
+                    string soapXml = BuildSoapEnvelope(request);
+                    //Frm_主窗体.logger.Info($"=== SOAP请求内容 ===", false);
+                    Frm_主窗体.logger.Info(soapXml, false);
+                    //Frm_主窗体.logger.Info($"=== SOAP请求内容结束 ===", false);
+                    httpContent = new StringContent(soapXml, Encoding.UTF8, "text/xml");
+                }
+                else
+                {
+                    // RESTful API 调用 - 使用 JSON 格式
+                    string jsonContent = JsonConvert.SerializeObject(request, Formatting.Indented);
+                    //Frm_主窗体.logger.Info($"=== JSON请求内容 ===", false);
+                    Frm_主窗体.logger.Info(jsonContent, false);
+                    //Frm_主窗体.logger.Info($"=== JSON请求内容结束 ===", false);
+                    httpContent = new StringContent(jsonContent, Encoding.UTF8, "application/json");
+                }
 
                 // 发送POST请求
+                //Frm_主窗体.logger.Info($"开始发送HTTP POST请求...", false);
                 HttpResponseMessage responseMsg = await _httpClient.PostAsync(apiUrl, httpContent, cts.Token);
+                //Frm_主窗体.logger.Info($"HTTP状态码: {responseMsg.StatusCode} ({(int)responseMsg.StatusCode})", false);
                 responseMsg.EnsureSuccessStatusCode();
 
                 // 反序列化响应
-                string responseJson = await responseMsg.Content.ReadAsStringAsync();
-                string mesResponse = JsonConvert.DeserializeObject<string>(responseJson);
+                string responseContent = await responseMsg.Content.ReadAsStringAsync();
+                //Frm_主窗体.logger.Info($"=== MES响应内容 ===", false);
+                Frm_主窗体.logger.Info(responseContent, false);
+               // Frm_主窗体.logger.Info($"=== MES响应内容结束 ===", false);
+
+                string mesResponse;
+                if (isWebService)
+                {
+                    // 解析 SOAP 响应
+                    mesResponse = ParseSoapResponse(responseContent);
+                    //Frm_主窗体.logger.Info($"SOAP解析结果: {mesResponse}", false);
+                }
+                else
+                {
+                    // 解析 JSON 响应
+                    mesResponse = JsonConvert.DeserializeObject<string>(responseContent);
+                    //Frm_主窗体.logger.Info($"JSON解析结果: {mesResponse}", false);
+                }
 
                 // 业务状态判断
-                if (mesResponse == "1")
-                    return "1";
+                if (mesResponse == "0")
+                {
+                    //Frm_主窗体.logger.Info($"上传结果: 失败", false);
+                    return "0";
+                }
 
-                return "0";
+                //Frm_主窗体.logger.Info($"上传结果: 成功", false);
+                return "1";
             }
             catch (HttpRequestException ex)
             {
-                Frm_主窗体.logger.Error($"HTTP请求异常：{ex.Message}", false);
-                return "1";
+                Frm_主窗体.logger.Error($"HTTP请求异常: {ex.Message}", false);
+                return "0";
             }
             catch (JsonException ex)
             {
-                Frm_主窗体.logger.Error($"JSON序列化/反序列化异常：{ex.Message}", false);
-                return "1";
+                Frm_主窗体.logger.Error($"JSON序列化/反序列化异常: {ex.Message}", false);
+                return "0";
             }
             catch (Exception ex)
             {
-                Frm_主窗体.logger.Error($"未知异常：{ex.Message}", false);
+                Frm_主窗体.logger.Error($"未知异常: {ex.Message}", false);
+                return "1";
+            }
+        }
+
+        /// <summary>
+        /// 构建 SOAP 请求信封
+        /// </summary>
+        private string BuildSoapEnvelope(MesUploadRequest泽鸿 request)
+        {
+            // 使用长字符串拼接Test_list
+            string testList = string.Join(",", request.Test_list);
+            string soapEnvelope = $@"<?xml version=""1.0"" encoding=""utf-8""?>
+                <soap:Envelope xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns:xsd=""http://www.w3.org/2001/XMLSchema"" xmlns:soap=""http://schemas.xmlsoap.org/soap/envelope/"">
+            <soap:Body>
+                <MZ_Data_Insert xmlns=""http://tempuri.org/"">
+                <Station>{request.Station}</Station>
+                <Barcode>{request.Barcode}</Barcode>
+                <States>{request.States}</States>
+                <Test_list>{testList}</Test_list>
+                <Testtime>{request.Testtime}</Testtime>
+                </MZ_Data_Insert>
+            </soap:Body>
+            </soap:Envelope>";
+
+            return soapEnvelope;
+        }
+
+        /// <summary>
+        /// 解析 SOAP 响应
+        /// </summary>
+        private string ParseSoapResponse(string soapResponse)
+        {
+            try
+            {
+                // 尝试从 SOAP 响应中提取结果
+                // 查找 <MZ_Data_InsertResult> 标签
+                var startTag = "<MZ_Data_InsertResult>";
+                var endTag = "</MZ_Data_InsertResult>";
+
+                int startIndex = soapResponse.IndexOf(startTag);
+                if (startIndex >= 0)
+                {
+                    startIndex += startTag.Length;
+                    int endIndex = soapResponse.IndexOf(endTag, startIndex);
+                    if (endIndex >= 0)
+                    {
+                        return soapResponse.Substring(startIndex, endIndex - startIndex).Trim();
+                    }
+                }
+
+                // 如果没找到标准标签,尝试查找其他可能的结果标签
+                var resultTag = "<Result>";
+                var resultEndTag = "</Result>";
+                startIndex = soapResponse.IndexOf(resultTag);
+                if (startIndex >= 0)
+                {
+                    startIndex += resultTag.Length;
+                    int endIndex = soapResponse.IndexOf(resultEndTag, startIndex);
+                    if (endIndex >= 0)
+                    {
+                        return soapResponse.Substring(startIndex, endIndex - startIndex).Trim();
+                    }
+                }
+
+                // 默认返回0表示成功
+                return "0";
+            }
+            catch
+            {
                 return "1";
             }
         }
